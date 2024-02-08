@@ -22,6 +22,7 @@ The image is now ready to be used.
 ---
 
 ## Common Errors
-- `Manifest unknown`<br>
+- `manifest unknown`<br>
 Make sure you are connected to the internet and the image name you're trying to pull is correct.
-- 
+- `pull access denied for X`<br>
+Make sure the image name you're trying to pull is correct.
